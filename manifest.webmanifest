@@ -1,0 +1,24 @@
+{
+  "id": "/ai-creator-hub/",
+  "name": "AI Creator Hub",
+  "short_name": "AI Creator Hub",
+  "description": "Free AI tools for creators: titles, captions, hashtags, scripts, thumbnails and editing prompts.",
+  "start_url": "/ai-creator-hub/?source=pwa",
+  "scope": "/ai-creator-hub/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "en",
+  "categories": ["productivity", "utilities", "social"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "YouTube Title Generator", "url": "/ai-creator-hub/?tool=title", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Hashtag Generator", "url": "/ai-creator-hub/?tool=hashtag", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Shorts Script Generator", "url": "/ai-creator-hub/?tool=script", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
